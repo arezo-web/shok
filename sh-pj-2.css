@@ -1,0 +1,146 @@
+
+.dark .darkbg{
+    color: white;
+    border-color:  white;
+}
+
+.dark .whitetext{
+    color: #fff !important;
+}
+.right{
+    direction: ltr;
+}
+body{
+    background: url(bck1.jpg) no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.dark .body1{
+    background: url(Capture1.PNG) no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    
+}
+
+
+
+.form-check-input{
+    width: 2.5em !important;
+    height: 1.5em !important;
+}
+
+.line{
+    margin-top: 5px;
+}
+
+.ityped-cursor {
+    font-size: 2.2rem;
+    opacity: 1;
+    -webkit-animation: blink 0.3s infinite;
+    -moz-animation: blink 0.3s infinite;
+    animation: blink 0.3s infinite;
+    animation-direction: alternate;
+}
+
+@keyframes blink {
+    100% {
+        opacity: 0;
+    }
+}
+
+@-webkit-keyframes blink {
+    100% {
+        opacity: 0;
+    }
+}
+
+@-moz-keyframes blink {
+    100% {
+        opacity: 0;
+    }
+}
+
+.row1 >div{
+    border: 2px solid white;
+    width: 100px;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+
+
+
+@media ( max-width : 575px) {
+    .row1 >div{
+    border: 2px solid white;
+    width: 65px;
+    border-radius: 20px;
+    margin: 3px;
+    padding: 5px;
+}
+
+}
+
+.icon a{
+    width: 50px;
+    height: 50px;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 100%;
+    border: 1px rgb(65, 62, 62) solid;
+    background: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: rgb(65, 62, 62);
+    
+    
+}
+
+.icon a:hover{
+    background-color: rgb(21, 155, 199);
+    border: rgb(21, 155, 199);
+    color: white;
+}
+
+textarea{
+    height: 288px;
+}
+
+iframe{
+    height: 350px;
+}
+
+.card{
+    border-bottom: rgb(21, 155, 199) 3px solid;
+    border-top: rgb(21, 155, 199) 3px solid;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.card h4, p{
+    margin: 0px;
+
+}
+
+.card i{
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 100%;
+    font-size: 20px; 
+}
+
+
+
+.hover{
+    color: rgb(26, 174, 233);
+    border: 1px solid rgb(26, 174, 233);
+    padding: 7px;
+    border-radius: 5px;
+    background-color: transparent;
+}
+

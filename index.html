@@ -1,0 +1,220 @@
+ <!DOCTYPE html>
+<html x-data="darkmode" lang="fa" dir="rtl" :class="{ 'dark' : darkmode}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>second project</title>
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="sh-pj-2.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link rel="stylesheet" href="fonts/Vazir.ttf">
+    <script src="https://unpkg.com/ityped@1.0.3"></script>
+</head>
+<body class="body1">
+   <!-- <div class="container">
+     <div class="row">
+         <div class="bg-light darkbg">
+         <p class="text-dark whitebg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis rerum maxime tempore porro maiores rem architecto nulla, iste eaque non impedit sequi atque vel quas mollitia, animi fugiat, iusto aliquid.</p>
+        </div>
+     </div>
+   </div> -->
+
+   <div class="d-flex m-4 right">
+        <i class="fa fa-sun text-dark mx-2 fs-4 line whitetext"></i>
+        
+        <div class="form-check form-switch mx-2">
+            <input x-model="darkmode" type="checkbox" class="form-check-input">
+        </div>
+
+        <i class="fa fa-moon text-dark mx-2 fs-5 line whitetext"></i>
+   </div>
+
+    <div class="container text-center">
+      <h2> <span class="whitetext">  آغاذ کتاب جدید</span>
+        <span><span id="text" class="whitetext text-primary">  </span></span>   </h2>
+      <p class="my-4 whitetext"> ورونیکا تصمیم میگیرد بمیرد:نویسنده پائولو کوئلیو</p>
+
+    </div>
+
+    <div class="container py-4">
+        <div x-data="countdown" class="row justify-content-center whitetext row1">
+            <div class="" >
+                <h2 x-text="days"></h2>
+                <h5>روز</h5>
+            </div>
+            <div class="" >
+                <h2 x-text="hours"></h2>
+                <h5>ساعت</h5>
+            </div>
+            <div class="" >
+                <h2 x-text="minutes"></h2>
+                <h5>دقیقه</h5>
+            </div>
+            <div class="" >
+                <h2 x-text="seconds"></h2>
+                <h5>ثانیه</h5>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="container text-center">
+        <p class="mb-4 whitetext">خرید کتاب ورونیکا تصمیم میگیرد بمیرد:نویسنده پائولو کوئلیو،منتشر شده درسال 2000 (تعداد محدود است.)</p>
+
+
+      <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-6 col-sm-8">
+             <div class="input-group">
+              <input type="text" class="form-control">
+              <button class="btn btn-primary" type="button">درج سفارش</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="container py-4 icon ">
+         
+            <a href="" class="darkbg">
+                <i class="fab fa-telegram fa-2x"></i>
+            </a>
+            <a href="" class="darkbg">
+                <i class="fab fa-instagram fa-2x"></i>
+            </a>
+            <a href="" class="darkbg">
+                <i class="fab fa-whatsapp fa-2x"></i>
+            </a>
+            <a href="" class="darkbg">
+                <i class="fab fa-twitter fa-2x"></i>
+            </a>
+         
+      </div>
+    </div>
+
+    <div class="container py-4">
+        <h2 class="text-center mb-5 whitetext">ارتباط با ما</h2>
+        <div class="row">
+            <div class="col-md-5 col-lg-5 col-sm-12">
+                <div class="card p-4">
+
+                    <div class="d-flex align-items-center my-2 whitetext">
+                        <i class="fa fa-map-marker-alt mx-4"></i>
+                        <div class="">
+                            <h4>ادرس:</h4>
+                            <p>افغانستان , هرات ,  کتابخانه عامه</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center my-2 whitetext">
+                        <i class="fa fa-envelope mx-4"></i>
+                        <div class="">
+                            <h4>ایمیل:</h4>
+                            <p>herat_library@gamil.com</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center my-2 whitetext">
+                        <i class="fa fa-phone mx-4"></i>
+                        <div class="">
+                            <h4>تماس:</h4>
+                            <p>00937551263</p>
+                        </div>
+                    </div>
+
+                    <div class="row justify-content-center my-2">
+                        <div class="col-md-10 col-lg-10 col-sm-10">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3294.0400848005524!2d62.205424325170924!3d34.349457901979655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f3ce6e4dcbe2ca9%3A0x653291301c8ae225!2z2LTZgdin2K7Yp9mG2Ycg2K3ZiNiy2YjbjCDZh9ix2KfYqg!5e0!3m2!1sfa!2s!4v1761149897326!5m2!1sfa!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-100"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-7 col-lg-7 col-sm-12">
+                <div class="card p-4">
+                     <form action="" class="row">
+                        <div class="my-3 col-lg-6">
+                            <label for="name" class="form-label whitetext">نام:</label>
+                            <input type="text" id="name" class="form-control" name="name">
+                        </div>
+                        <div class="my-3 col-lg-6">
+                            <label for="email" class="form-label whitetext">ایمیل:</label>
+                            <input type="email" id="email" class="form-control" name="email">
+                        </div>
+
+                         <div class="mb-3 col-lg-12">
+                            <label for="address" class="form-label whitetext">ادرس:</label>
+                            <input type="text" id="address" class="form-control" name="address">
+                        </div>
+                        
+                        <div class="mb-3 col-lg-12">
+                            <label for="text" class="form-labe whitetext mb-2">پیام:</label>
+                            <textarea name="text" id="text" class="form-control"></textarea>
+                        </div>
+
+                        <input type="submit" class="hover darkbg w-25 mx-auto  mt-3" value="درج پیام">
+                        
+                    </form>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+<script>
+    document.addEventListener('alpine:init', () => {
+        Alpine.data('darkmode', () => ({
+            darkmode: false,
+ 
+            init() {
+                this.darkmode = localStorage.theme === 'dark' ? true : false
+
+                this.$watch('darkmode', (value) => {
+                    localStorage.theme = value ? 'dark' : 'light';
+                })
+            }
+        })) ,
+
+          Alpine.data('countdown', () => ({
+            days: '00',
+            hours: '00',
+            minutes: '00',
+            seconds: '00',
+
+ 
+            init() {
+             
+                let endDate = new Date(2025, 11,22).getTime();
+
+                setInterval(() => {
+                    let nowDate = new Date().getTime();
+
+                    let time = endDate - nowDate;
+
+                    if( time >= 0 ) {
+                        this.days = this.format(Math.floor( time / (1000 * 60 * 60 * 50)));
+                        this.hours = this.format(Math.floor( ( time % (1000 * 60 * 60 * 50)) / (1000 * 60 * 60)));
+                        this.minutes = this.format(Math.floor( ( time % (1000 * 60 * 60 )) / (1000 * 60)));
+                        this.seconds = this.format(Math.floor( ( time % (1000 * 60 )) / 1000 ));
+                        
+                    }
+                }, 1000);
+            },
+
+            format(num) {
+                return num < 10 ? '0' + num : num;
+            }
+
+
+        }))
+    })
+</script>
+
+<script>
+    const textElement = document.querySelector('#text')
+
+    ityped.init(textElement, { strings: ['    ورونیکا تصمیم میگیرد بمیرد ' , '    ورونیکا تصمیم میگیرد بمیرد...' ] });
+</script>
+</body>
+</html>
